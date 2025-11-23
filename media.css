@@ -1,0 +1,111 @@
+/*media query coding*/
+
+@media(max-width: 1024px)
+{
+
+}
+
+
+
+@media(max-width: 768px)
+{
+	.footer-con{
+		flex-direction: column;
+		gap: 30px;
+	}
+
+	.footer-con .f-left{
+		width: 100%;
+	}
+	.footer-con .f-right{
+		width: 100%;
+	}
+}
+
+
+@media(max-width: 426px)
+{
+	body{
+		padding: 0;
+	}
+	.con-2{
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	.digi-img-con{
+		width: 100%;
+		
+	}
+
+	.search-logo{
+		width: 100%;
+		justify-content: center;
+	}
+
+	/*
+		start section area coding
+	*/
+
+			.section{
+				flex-direction: column;
+			}
+
+			.section .section-left{
+				width: 100%;
+			}
+
+			.section .section-right{
+				width: 100%;
+			}
+
+			.option-details{
+				flex-direction: column;
+			}
+
+			.option-details-con{
+				width: 100%;
+			}
+
+	/*
+		end section area coding
+	*/
+
+
+	/* start footer coding*/
+	.f-left ul{
+		flex-direction: column;
+	}
+
+	.f-right .img-con img{
+		width: 100%;
+
+	}
+	/* end footer coding*/
+}
+
+
+@media(max-width: 375px)
+{
+	.high-court-jharkhand-heading{
+		font-size: 15px;
+	}
+
+	.section-right .nov-2000{
+		font-size: 12px;
+	}
+
+	.read-tour-con button{
+		padding: 8px;
+		font-size: 12px;
+	}
+
+
+	
+}
+
+
+@media(max-width: 321px)
+{
+	
+}
